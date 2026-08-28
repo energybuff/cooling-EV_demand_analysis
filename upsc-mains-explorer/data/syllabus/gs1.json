@@ -1,0 +1,259 @@
+{
+  "id": "GS1",
+  "name": "General Studies I",
+  "subtitle": "Indian Heritage and Culture, History and Geography of the World and Society",
+  "marks": 250,
+  "sections": [
+    {
+      "id": "gs1.culture",
+      "name": "Indian Heritage & Culture",
+      "syllabus": "Indian culture will cover the salient aspects of Art Forms, Literature and Architecture from ancient to modern times.",
+      "microthemes": [
+        {
+          "id": "gs1.culture.architecture",
+          "name": "Architecture & Built Heritage",
+          "syllabus": "Harappan town planning, temple styles (Nagara, Dravida, Vesara), stupas, rock-cut caves, Indo-Islamic and colonial architecture.",
+          "keywords": ["architecture", "temple architecture", "nagara", "dravida", "vesara", "stupa", "chaitya", "vihara", "rock-cut", "rock cut", "cave architecture", "ajanta", "ellora", "khajuraho", "indo-islamic", "mughal architecture", "town planning", "urban planning", "harappan", "indus valley civilization", "indus valley", "monument", "fort", "shore temple", "gopuram", "colonial architecture"]
+        },
+        {
+          "id": "gs1.culture.sculpture",
+          "name": "Sculpture, Bronzes & Numismatics",
+          "syllabus": "Schools of sculpture (Gandhara, Mathura, Amaravati), Chola bronzes, terracotta, coinage as a source of history.",
+          "keywords": ["sculpture", "gandhara", "mathura school", "amaravati", "bronze", "chola bronze", "terracotta", "iconography", "numismatic", "coinage", "coins", "seals", "statue", "idol"]
+        },
+        {
+          "id": "gs1.culture.painting",
+          "name": "Painting, Crafts & Textiles",
+          "syllabus": "Mural and miniature traditions, Pahari/Rajput/Mughal schools, folk painting, handicrafts, textiles and GI crafts.",
+          "keywords": ["painting", "mural", "fresco", "miniature", "pahari", "rajput painting", "mughal painting", "madhubani", "warli", "pattachitra", "kalamkari", "handicraft", "handloom", "textile", "craft", "pottery"]
+        },
+        {
+          "id": "gs1.culture.performing",
+          "name": "Performing Arts",
+          "syllabus": "Classical and folk dance, Hindustani and Carnatic music, theatre, puppetry, martial and ritual art forms.",
+          "keywords": ["dance", "classical dance", "bharatanatyam", "kathak", "odissi", "kuchipudi", "manipuri", "mohiniyattam", "kathakali", "sattriya", "music", "hindustani", "carnatic", "raga", "musical instrument", "theatre", "drama", "puppetry", "folk art", "performing art", "festival"]
+        },
+        {
+          "id": "gs1.culture.literature",
+          "name": "Literature & Languages",
+          "syllabus": "Sanskrit, Pali, Prakrit, Sangam and regional literature; Bhakti and Sufi literature; classical language status.",
+          "keywords": ["literature", "sangam", "sanskrit", "prakrit", "pali", "tamil literature", "classical language", "poetry", "poet", "text", "manuscript", "epic", "vedic literature", "puranas", "bhakti literature", "dramaturgy", "language"]
+        },
+        {
+          "id": "gs1.culture.philosophy",
+          "name": "Philosophy, Religion & Reform Traditions",
+          "syllabus": "Schools of Indian philosophy, Buddhism, Jainism, Bhakti and Sufi movements, syncretic traditions.",
+          "keywords": ["philosophy", "buddhism", "buddhist", "jainism", "jain", "bhakti", "sufi", "sufism", "saint", "vedanta", "upanishad", "religion", "sect", "monastic", "mystic", "spiritual", "shaivism", "vaishnavism", "tantric", "chaitanya", "sikhism"]
+        },
+        {
+          "id": "gs1.culture.ancient-polity",
+          "name": "Ancient & Medieval Polity, Society and Economy",
+          "syllabus": "Salient aspects of ancient and medieval Indian states, administration, education and society from the earliest times.",
+          "keywords": ["mauryan", "ashoka", "gupta", "vijayanagara", "krishnadeva", "delhi sultanate", "chola administration", "satavahana", "kushana", "harsha", "mughal empire", "vedic", "taxila", "nalanda", "university", "guild", "ancient india", "medieval india", "inscriptions", "travellers", "administration of the", "land grants", "feudalism"]
+        },
+        {
+          "id": "gs1.culture.conservation",
+          "name": "Heritage Conservation & Cultural Institutions",
+          "syllabus": "Protection of monuments and intangible heritage, museums, ASI, UNESCO World Heritage, GI tags, cultural diplomacy.",
+          "keywords": ["heritage", "conservation", "unesco", "world heritage", "museum", "archaeological survey", "intangible", "geographical indication", "restoration", "preserve", "safeguarding", "cultural diplomacy", "soft power", "art heritage"]
+        }
+      ]
+    },
+    {
+      "id": "gs1.modern",
+      "name": "Modern Indian History & Freedom Struggle",
+      "syllabus": "Modern Indian history from about the middle of the eighteenth century until the present - significant events, personalities, issues. The Freedom Struggle - its various stages and important contributors/contributions from different parts of the country. Post-independence consolidation and reorganization within the country.",
+      "microthemes": [
+        {
+          "id": "gs1.modern.colonial-expansion",
+          "name": "Colonial Expansion & Early Resistance (1750-1857)",
+          "syllabus": "East India Company expansion, subsidiary alliance, doctrine of lapse, tribal and peasant uprisings, the Revolt of 1857.",
+          "keywords": ["east india company", "british expansion", "subsidiary alliance", "doctrine of lapse", "annexation", "1857", "revolt of 1857", "uprising", "sepoy", "mutiny", "tribal revolt", "peasant revolt", "santhal", "eighteenth century", "mid-eighteenth", "fragmented polity", "battle of", "regional powers", "dalhousie", "governor-general", "governor general"]
+        },
+        {
+          "id": "gs1.modern.reform",
+          "name": "Socio-Religious Reform & Indian Renaissance",
+          "syllabus": "Nineteenth century reform movements, Brahmo Samaj, Arya Samaj, Young Bengal, anti-caste and self-respect movements.",
+          "keywords": ["reform movement", "socio-religious", "renaissance", "brahmo", "arya samaj", "young bengal", "raja ram mohan", "vidyasagar", "widow remarriage", "sati", "social reform", "anti-caste", "self-respect", "jyotiba phule", "ambedkar", "temple entry", "dalit movement", "non-brahmin"]
+        },
+        {
+          "id": "gs1.modern.colonial-economy",
+          "name": "Colonial Economic Policy & Its Impact",
+          "syllabus": "Land revenue settlements, drain of wealth, de-industrialisation, commercialisation of agriculture, famines, railways and plantations.",
+          "keywords": ["economic policies of the british", "drain of wealth", "de-industrialisation", "deindustrialization", "land revenue", "permanent settlement", "ryotwari", "mahalwari", "famine", "commercialisation of agriculture", "plantation", "indigo", "tea garden", "railways in india", "colonial economy", "indentured labour", "economic critique", "artisan", "rural economy", "traditional industr"]
+        },
+        {
+          "id": "gs1.modern.freedom-struggle",
+          "name": "Phases of the Freedom Struggle",
+          "syllabus": "Moderates and Extremists, revolutionary nationalism, Gandhian mass movements, Congress-League politics, INA and the final phase.",
+          "keywords": ["freedom struggle", "national movement", "moderates", "extremists", "swadeshi", "home rule", "non-cooperation", "civil disobedience", "quit india", "khilafat", "dandi", "salt satyagraha", "revolutionary", "indian national congress", "muslim league", "azad hind", "naval mutiny", "ina", "nationalism", "national identity", "mahatma gandhi", "gandhi", "independence movement", "anti-colonial", "satyagraha", "champaran", "left within the national movement", "trade union movement", "peasant movements", "struggle for freedom", "indian independence"]
+        },
+        {
+          "id": "gs1.modern.personalities",
+          "name": "Personalities & Regional Contributions",
+          "syllabus": "Contributions of leaders, thinkers and regions to the freedom struggle, including women and marginalised groups.",
+          "keywords": ["contribution of", "role of women in the freedom", "personalities", "tagore", "subhas chandra bose", "bhagat singh", "tilak", "gokhale", "sardar patel", "nehru", "role played by", "regional variations", "different parts of the country", "leader", "maulana", "abul kalam azad", "contributions of"]
+        },
+        {
+          "id": "gs1.modern.partition-independence",
+          "name": "Partition, Transfer of Power & Constitution Making",
+          "syllabus": "Communal politics, the Pakistan demand, Cabinet Mission, partition and the Constituent Assembly.",
+          "keywords": ["partition", "transfer of power", "cabinet mission", "constituent assembly", "two-nation", "communal award", "government of india act", "separate electorate", "cripps", "mountbatten", "1947"]
+        },
+        {
+          "id": "gs1.modern.post-independence",
+          "name": "Post-Independence Consolidation & Reorganisation",
+          "syllabus": "Integration of princely states, linguistic reorganisation of states, planning and nation-building, later state formation.",
+          "keywords": ["princely states", "integration", "reorganisation", "reorganization", "linguistic states", "states reorganisation", "formation of new states", "post-independence", "after independence", "nation building", "nehruvian", "green revolution history", "accession", "bhoodan", "gramdan", "vinoba", "jai jawan", "slogan", "tashkent", "bangladesh"]
+        }
+      ]
+    },
+    {
+      "id": "gs1.world",
+      "name": "World History",
+      "syllabus": "History of the world will include events from 18th century such as industrial revolution, world wars, redrawal of national boundaries, colonization, decolonization, political philosophies like communism, capitalism, socialism etc. - their forms and effect on the society.",
+      "microthemes": [
+        {
+          "id": "gs1.world.industrial-revolution",
+          "name": "Industrial Revolution & Its Consequences",
+          "syllabus": "Causes and course of industrialisation, its social consequences, and comparison with industrialisation elsewhere.",
+          "keywords": ["industrial revolution", "industrialization of", "industrialisation in england", "factory system", "quality of life of the people", "urbanisation in europe"]
+        },
+        {
+          "id": "gs1.world.colonisation",
+          "name": "Colonisation & Decolonisation",
+          "syllabus": "Imperialism, scramble for Africa, decolonisation in Asia and Africa, apartheid and post-colonial state formation.",
+          "keywords": ["colonization", "colonisation", "decolonization", "decolonisation", "imperialism", "scramble for africa", "apartheid", "malay peninsula", "colonial rule in", "african countries", "latin america", "post-colonial", "africa", "artificially created"]
+        },
+        {
+          "id": "gs1.world.world-wars",
+          "name": "World Wars & Redrawal of Boundaries",
+          "syllabus": "Causes and consequences of the two World Wars, peace settlements, redrawal of national boundaries.",
+          "keywords": ["world war", "first world war", "second world war", "versailles", "league of nations", "germany", "nazi", "fascism", "holocaust", "redrawal", "national boundaries", "suez crisis", "cold war", "berlin", "great depression", "economic depression"]
+        },
+        {
+          "id": "gs1.world.political-philosophies",
+          "name": "Political Philosophies: Capitalism, Socialism, Communism",
+          "syllabus": "Forms of political and economic philosophies and their effect on society.",
+          "keywords": ["capitalism", "socialism", "communism", "marxism", "political philosophies", "new economic policy", "lenin", "bolshevik", "welfare state", "liberalism", "totalitarian"]
+        },
+        {
+          "id": "gs1.world.revolutions",
+          "name": "Revolutions & Formation of Nation States",
+          "syllabus": "American, French, Russian and Chinese revolutions; unification movements; rise of nation states.",
+          "keywords": ["french revolution", "american revolution", "russian revolution", "chinese revolution", "unification of germany", "unification of italy", "nation state", "revolution of", "civil war"]
+        }
+      ]
+    },
+    {
+      "id": "gs1.society",
+      "name": "Indian Society",
+      "syllabus": "Salient features of Indian Society, Diversity of India. Role of women and women's organization, population and associated issues, poverty and developmental issues, urbanization, their problems and their remedies. Effects of globalization on Indian society. Social empowerment, communalism, regionalism & secularism.",
+      "microthemes": [
+        {
+          "id": "gs1.society.diversity",
+          "name": "Salient Features & Diversity of Indian Society",
+          "syllabus": "Caste, tribe, family, kinship, religion and language as structuring features; unity in diversity.",
+          "keywords": ["indian society", "diversity", "unity in diversity", "caste system", "caste", "tribe", "tribal", "kinship", "joint family", "social structure", "pluralism", "plural", "identity", "sanskritisation", "social institution", "endogamy", "denotified", "custom", "tradition", "obscurantism", "superstition", "cultural pocket"]
+        },
+        {
+          "id": "gs1.society.women",
+          "name": "Role of Women & Women's Organisations",
+          "syllabus": "Women's status, gender relations, women's movements and organisations, gender-based violence and participation.",
+          "keywords": ["women", "woman", "gender", "patriarchy", "feminis", "women's organization", "women's organisation", "women's movement", "empowering women", "female", "girl", "sexual harassment", "domestic violence", "self help group", "matrilineal", "gender bias", "gender gap", "widow", "feminization", "feminisation"]
+        },
+        {
+          "id": "gs1.society.population",
+          "name": "Population, Demography & Migration",
+          "syllabus": "Population growth and control, demographic dividend, ageing, sex ratio, internal and international migration.",
+          "keywords": ["population", "demographic", "demography", "fertility", "sex ratio", "ageing", "aged population", "elderly", "migration", "migrant", "census", "birth rate", "family planning", "population growth", "urban population"]
+        },
+        {
+          "id": "gs1.society.poverty",
+          "name": "Poverty & Developmental Issues",
+          "syllabus": "Poverty, deprivation, inequality, displacement and development-induced social problems.",
+          "keywords": ["poverty", "poor", "deprivation", "inequality", "developmental issues", "displacement", "rehabilitation", "hunger", "malnutrition", "destitution", "vulnerable sections of society", "livelihood", "aspirational district"]
+        },
+        {
+          "id": "gs1.society.urbanisation",
+          "name": "Urbanisation: Problems & Remedies",
+          "syllabus": "Urban growth, slums, urban services, smart cities and rural-urban linkages.",
+          "keywords": ["urbanization", "urbanisation", "urban", "city", "cities", "slum", "smart city", "smart cities", "metropolitan", "megacity", "mega cities", "rural urban", "rural-urban", "urban mass transport", "housing", "urban habitat", "urban sprawl", "town"]
+        },
+        {
+          "id": "gs1.society.globalisation",
+          "name": "Effects of Globalisation on Indian Society",
+          "syllabus": "Cultural, social and economic effects of globalisation, cultural homogenisation and hybridisation.",
+          "keywords": ["globalization", "globalisation", "cultural homogenization", "consumerism", "westernization", "westernisation", "modernization", "modernisation", "cultural diversity", "media influence", "popular culture"]
+        },
+        {
+          "id": "gs1.society.communalism",
+          "name": "Communalism, Regionalism & Secularism",
+          "syllabus": "Communal politics and violence, regional identity movements, the Indian model of secularism.",
+          "keywords": ["communalism", "communal", "regionalism", "regional aspirations", "secularism", "secular", "sub-nationalism", "separatis", "linguistic chauvinism", "sons of the soil", "religious fundamentalism", "riot"]
+        },
+        {
+          "id": "gs1.society.empowerment",
+          "name": "Social Empowerment & Marginalised Groups",
+          "syllabus": "Empowerment of Scheduled Castes, Scheduled Tribes, minorities, persons with disabilities and other marginalised sections.",
+          "keywords": ["social empowerment", "empowerment", "scheduled caste", "scheduled tribe", "dalit", "minorit", "disab", "divyang", "transgender", "marginalised", "marginalized", "social justice", "affirmative action", "reservation", "inclusion", "lower social strata", "denotified tribes", "education system", "digital initiative"]
+        }
+      ]
+    },
+    {
+      "id": "gs1.geo",
+      "name": "Geography of the World & India",
+      "syllabus": "Salient features of world's physical geography. Distribution of key natural resources across the world (including South Asia and the Indian sub-continent); factors responsible for the location of primary, secondary, and tertiary sector industries in various parts of the world (including India). Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc., geographical features and their location - changes in critical geographical features (including water-bodies and ice-caps) and in flora and fauna and the effects of such changes.",
+      "microthemes": [
+        {
+          "id": "gs1.geo.geomorphology",
+          "name": "Geomorphology & Plate Tectonics",
+          "syllabus": "Continental drift, plate tectonics, fold mountains, landforms and their evolution.",
+          "keywords": ["plate tectonics", "continental drift", "fold mountain", "mantle plume", "landform", "geomorph", "erosion", "gorge", "plateau", "himalayan orogeny", "rift", "island arc", "archipelago", "sea floor spreading", "isostasy", "peninsular", "subcontinent", "origin and evolution of the earth", "solar system", "planet"]
+        },
+        {
+          "id": "gs1.geo.climatology",
+          "name": "Climatology & Weather Systems",
+          "syllabus": "Atmospheric circulation, monsoon, jet streams, cyclones, El Nino/La Nina, air masses and climatic regions.",
+          "keywords": ["monsoon", "climate", "climatic", "cyclone", "tropical cyclone", "jet stream", "el nino", "la nina", "air mass", "western disturbance", "rainfall", "precipitation", "atmospher", "temperature inversion", "heat island", "heat wave", "drought", "weather", "desert", "hemisphere", "latitude"]
+        },
+        {
+          "id": "gs1.geo.oceanography",
+          "name": "Oceanography & Coastal Systems",
+          "syllabus": "Ocean currents, salinity, coral reefs, ocean floor, sea level change and marine resources.",
+          "keywords": ["ocean", "oceanic", "sea", "marine", "coral", "reef", "ocean current", "salinity", "tide", "coastal", "estuar", "mangrove", "dead zone", "blue economy", "continental shelf", "arctic", "antarctic", "polar", "artic", "pisciculture", "blue revolution"]
+        },
+        {
+          "id": "gs1.geo.resources",
+          "name": "Distribution of Natural Resources",
+          "syllabus": "Global and South Asian distribution of minerals, energy, water, forest and soil resources.",
+          "keywords": ["natural resources", "mineral", "ore", "coal", "petroleum", "oil", "natural gas", "rare earth", "uranium", "thorium", "resource rich", "soil", "water resources", "groundwater", "ground water", "forest cover", "shale", "hydrocarbon", "energy resources", "raw material", "mining", "gondwana", "water stress", "water scarcity"]
+        },
+        {
+          "id": "gs1.geo.industrial-location",
+          "name": "Location of Industries & Economic Activity",
+          "syllabus": "Factors influencing the location of primary, secondary and tertiary industries in the world and in India.",
+          "keywords": ["location of industr", "localization of", "localisation of", "industrial location", "industrial corridor", "cotton textile", "sugar mill", "iron and steel industry", "food processing industr", "agro-based", "manufacturing", "cluster", "port", "special economic zone", "tertiary sector", "service sector location"]
+        },
+        {
+          "id": "gs1.geo.agriculture-geo",
+          "name": "Agricultural & Settlement Geography",
+          "syllabus": "Cropping patterns, agro-climatic regions, land use, and rural settlement geography of India.",
+          "keywords": ["cropping pattern", "agro-climatic", "land use", "settlement", "village", "irrigation geography", "river system", "drainage", "watershed", "interlinking of rivers", "delta", "flood plain", "pulse", "crop", "horticulture"]
+        },
+        {
+          "id": "gs1.geo.hazards",
+          "name": "Geophysical Hazards",
+          "syllabus": "Earthquakes, tsunamis, volcanic activity, cyclones, landslides, floods and their distribution.",
+          "keywords": ["earthquake", "seismic", "tsunami", "volcan", "landslide", "avalanche", "cloudburst", "flood", "hazard", "disaster prone", "vulnerability zone", "circum-pacific", "geophysical characteristic"]
+        },
+        {
+          "id": "gs1.geo.changes",
+          "name": "Changes in Critical Geographical Features",
+          "syllabus": "Changes in water bodies, ice caps, glaciers, flora and fauna, and the effects of such changes.",
+          "keywords": ["glacier", "ice cap", "ice sheet", "shrinking", "desertification", "sea level rise", "wetland", "lake", "aral", "receding", "changing course", "flora and fauna", "biodiversity loss", "permafrost", "climate change impact", "mountain ecosystem", "tourism"]
+        }
+      ]
+    }
+  ]
+}

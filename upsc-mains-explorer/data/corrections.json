@@ -1,0 +1,27 @@
+{
+  "_comment": "Year re-attributions applied to imported questions. The upstream community dump files the whole of GS1 2014 under 2015-2017. Each entry matches on a distinctive phrase (case- and punctuation-insensitive substring) within one paper.",
+  "year_fixes": [
+    {"paper": "GS1", "match": "urban planning and culture of the Indus Valley", "year": 2014},
+    {"paper": "GS1", "match": "Gandhara sculpture owed as much to the Romans", "year": 2014},
+    {"paper": "GS1", "match": "Taxila university", "year": 2014},
+    {"paper": "GS1", "match": "Sufis and medieval mystic saints", "year": 2014},
+    {"paper": "GS1", "match": "economic policies of the British in India from mid-eighteenth", "year": 2014},
+    {"paper": "GS1", "match": "naval mutiny prove to be the last nail", "year": 2014},
+    {"paper": "GS1", "match": "anti-colonial struggle in India", "year": 2014},
+    {"paper": "GS1", "match": "Suez Crisis", "year": 2014},
+    {"paper": "GS1", "match": "New Economic Policy - 1921 of Lenin", "year": 2014},
+    {"paper": "GS1", "match": "Germany be held responsible for causing the two World Wars", "year": 2014},
+    {"paper": "GS1", "match": "social problems which originated out of the speedy process", "year": 2014},
+    {"paper": "GS1", "match": "Male membership needs to be encouraged", "year": 2014},
+    {"paper": "GS1", "match": "annihilation of caste", "year": 2014},
+    {"paper": "GS1", "match": "growing population is the cause of poverty", "year": 2014},
+    {"paper": "GS1", "match": "debates on secularism differ", "year": 2014},
+    {"paper": "GS1", "match": "shrinking Himalayan glaciers", "year": 2014},
+    {"paper": "GS1", "match": "tea gardens all along the Shivaliks", "year": 2014},
+    {"paper": "GS1", "match": "fold mountain systems located along the margins", "year": 2014},
+    {"paper": "GS1", "match": "thousands of islands in Indonesian", "year": 2014},
+    {"paper": "GS1", "match": "Tropical cyclones are largely confined", "year": 2014},
+    {"paper": "GS1", "match": "heat islands", "year": 2014},
+    {"paper": "GS1", "match": "continental drift", "year": 2014}
+  ]
+}
