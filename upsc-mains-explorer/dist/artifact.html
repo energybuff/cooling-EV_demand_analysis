@@ -927,7 +927,7 @@ mark { background: color-mix(in srgb, var(--accent) 26%, transparent); color: in
       " · " + store.bookmarks.length + " bookmarked, " + store.attempted.length + " attempted";
   }
 
-  function exportMarkdown() {
+  function markdownForSelection() {
     var list = filtered();
     var lines = ["# UPSC Mains questions", "", "_" + list.length + " questions_", ""];
     var groups = groupKeys(list);
@@ -937,16 +937,60 @@ mark { background: color-mix(in srgb, var(--accent) 26%, transparent); color: in
       lines.push("## " + title, "");
       groups.get(key).forEach(function (q) {
         lines.push("- " + q.text + "  \n  _" + q.paper + " " + q.year +
-          (q.marks ? " · " + q.marks + " marks" : "") + "_");
+          (q.marks ? " \u00b7 " + q.marks + " marks" : "") + "_");
       });
       lines.push("");
     });
-    var blob = new Blob([lines.join("\n")], { type: "text/markdown" });
-    var a = document.createElement("a");
-    a.href = URL.createObjectURL(blob);
-    a.download = "upsc-mains-questions.md";
-    a.click();
-    URL.revokeObjectURL(a.href);
+    return lines.join("\n");
+  }
+
+  // Saving a file works two ways: a published page asks its host, which
+  // prompts the viewer; a local copy hands the browser a blob itself.
+  var downloadsNs = null;
+  var downloadsChecked = false;
+
+  function resolveDownloads(done) {
+    if (downloadsChecked) { done(downloadsNs); return; }
+    if (!(window.claude && typeof window.claude.use === "function")) {
+      downloadsChecked = true;
+      done(null);
+      return;
+    }
+    window.claude.use("downloads").then(function (ns) {
+      downloadsNs = ns;
+      downloadsChecked = true;
+      if (!ns) $("#export").hidden = true;   // no save surface here
+      done(ns);
+    }, function () {
+      downloadsChecked = true;
+      done(null);
+    });
+  }
+
+  function exportMarkdown() {
+    var text = markdownForSelection();
+    var btn = $("#export");
+    var label = btn.textContent;
+    function flash(message) {
+      btn.textContent = message;
+      setTimeout(function () { btn.textContent = label; }, 1400);
+    }
+    resolveDownloads(function (ns) {
+      if (ns) {
+        ns.save({ filename: "upsc-mains-questions.md", data: text }).then(
+          function () { flash("Saved"); },
+          function (err) { flash(err && err.code === "declined" ? "Cancelled" : "Save failed"); }
+        );
+        return;
+      }
+      var blob = new Blob([text], { type: "text/markdown" });
+      var a = document.createElement("a");
+      a.href = URL.createObjectURL(blob);
+      a.download = "upsc-mains-questions.md";
+      a.click();
+      URL.revokeObjectURL(a.href);
+      flash("Exported");
+    });
   }
 
   function wire() {
@@ -1038,6 +1082,7 @@ mark { background: color-mix(in srgb, var(--accent) 26%, transparent); color: in
     if (VIEWS.indexOf(hash) !== -1) state.view = hash;
     if (store.theme) document.documentElement.dataset.theme = store.theme;
     wire();
+    resolveDownloads(function () { /* hides Export where saving is unavailable */ });
     aboutBody();
     syncViewButtons();
     render();
