@@ -20,7 +20,7 @@
     hideAttempted: false,
     groupBy: "microtheme"
   };
-  var store = { bookmarks: [], attempted: [], theme: "light" };
+  var store = { bookmarks: [], attempted: [], theme: null };
   var practice = { list: [], i: 0, started: 0, tick: null };
 
   /* ------------------------------------------------------------------ util */
@@ -326,7 +326,9 @@
       tbody.appendChild(tr);
     });
     table.appendChild(tbody);
-    host.appendChild(table);
+    var scroller = el("div", "cov-scroll");
+    scroller.appendChild(table);
+    host.appendChild(scroller);
 
     var notes = el("div", "prose");
     notes.innerHTML =
@@ -571,7 +573,11 @@
       };
     });
     $("#theme-toggle").onclick = function () {
-      store.theme = store.theme === "dark" ? "light" : "dark";
+      // Respect whatever the host or the OS has chosen until the reader
+      // overrides it here; only then do we stamp the root element.
+      var current = document.documentElement.dataset.theme ||
+        (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+      store.theme = current === "dark" ? "light" : "dark";
       document.documentElement.dataset.theme = store.theme;
       saveStore();
     };
@@ -631,7 +637,7 @@
     loadStore();
     var hash = (location.hash || "").replace("#", "");
     if (VIEWS.indexOf(hash) !== -1) state.view = hash;
-    document.documentElement.dataset.theme = store.theme;
+    if (store.theme) document.documentElement.dataset.theme = store.theme;
     wire();
     aboutBody();
     syncViewButtons();

@@ -199,6 +199,13 @@ def main():
     (DIST / "upsc-mains-explorer.html").write_text(page)
     print(f"wrote dist/upsc-mains-explorer.html ({len(page) // 1024} KB)")
 
+    # Body-only variant for hosts that supply their own document skeleton.
+    body = re.search(r"<body>(.*)</body>", page, re.S).group(1).strip()
+    title = re.search(r"<title>(.*?)</title>", template).group(1)
+    fragment = f"<title>{title}</title>\n<style>\n{css}\n</style>\n{body}\n"
+    (DIST / "artifact.html").write_text(fragment)
+    print(f"wrote dist/artifact.html ({len(fragment) // 1024} KB)")
+
     for paper_id in EXPECTED:
         have = sum(c["have"] for c in coverage if c["paper"] == paper_id)
         want = sum(c["expected"] for c in coverage if c["paper"] == paper_id)
