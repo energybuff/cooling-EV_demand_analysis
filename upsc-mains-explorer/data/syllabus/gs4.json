@@ -1,0 +1,202 @@
+{
+  "id": "GS4",
+  "name": "General Studies IV",
+  "subtitle": "Ethics, Integrity and Aptitude",
+  "marks": 250,
+  "sections": [
+    {
+      "id": "gs4.ethics",
+      "name": "Ethics & Human Interface",
+      "syllabus": "Ethics and Human Interface: Essence, determinants and consequences of Ethics in human actions; dimensions of ethics; ethics in private and public relationships. Human Values - lessons from the lives and teachings of great leaders, reformers and administrators; role of family, society and educational institutions in inculcating values.",
+      "microthemes": [
+        {
+          "id": "gs4.ethics.essence",
+          "name": "Essence, Determinants & Consequences of Ethics",
+          "syllabus": "What ethics is, what determines ethical action, and the consequences of ethics in human action.",
+          "keywords": ["essence of ethics", "determinants", "consequences of ethics", "ethics in human action", "moral", "morality", "right and wrong", "ethical", "conscience", "value system", "normative", "virtue", "ethical reasoning", "dimensions of ethics", "descriptive ethics", "meta ethics", "applied ethics"]
+        },
+        {
+          "id": "gs4.ethics.private-public",
+          "name": "Ethics in Private & Public Relationships",
+          "syllabus": "Differences and tensions between ethics in private life and in public office.",
+          "keywords": ["private and public", "public relationship", "personal ethics", "private life", "public life", "dual standard", "role conflict", "public morality"]
+        },
+        {
+          "id": "gs4.ethics.human-values",
+          "name": "Human Values & Lessons from Great Leaders",
+          "syllabus": "Human values, and lessons from the lives and teachings of great leaders, reformers and administrators.",
+          "keywords": ["human values", "great leaders", "reformers and administrators", "teachings of", "lessons from the lives", "inspiration", "role model", "exemplary", "value education"]
+        },
+        {
+          "id": "gs4.ethics.family-society",
+          "name": "Role of Family, Society & Educational Institutions",
+          "syllabus": "How family, society and educational institutions inculcate values.",
+          "keywords": ["family", "society and educational", "educational institution", "inculcating values", "socialisation", "socialization", "upbringing", "school in value", "peer group", "parents"]
+        }
+      ]
+    },
+    {
+      "id": "gs4.attitude",
+      "name": "Attitude",
+      "syllabus": "Attitude: content, structure, function; its influence and relation with thought and behaviour; moral and political attitudes; social influence and persuasion.",
+      "microthemes": [
+        {
+          "id": "gs4.attitude.structure",
+          "name": "Attitude: Content, Structure & Function",
+          "syllabus": "Components and functions of attitude and its relation with thought and behaviour.",
+          "keywords": ["attitude", "attitudinal", "thought and behaviour", "belief", "prejudice", "stereotype", "cognitive", "behavioural component", "attitude change"]
+        },
+        {
+          "id": "gs4.attitude.moral-political",
+          "name": "Moral & Political Attitudes",
+          "syllabus": "Formation and role of moral and political attitudes in public life.",
+          "keywords": ["moral attitude", "political attitude", "ideolog", "partisan", "civic", "public opinion"]
+        },
+        {
+          "id": "gs4.attitude.persuasion",
+          "name": "Social Influence & Persuasion",
+          "syllabus": "Processes of social influence, conformity, obedience and persuasion.",
+          "keywords": ["social influence", "persuasion", "conformity", "obedience", "nudge", "behaviour change", "advertisement", "propaganda in attitude", "peer pressure"]
+        }
+      ]
+    },
+    {
+      "id": "gs4.aptitude",
+      "name": "Aptitude & Foundational Values for Civil Service",
+      "syllabus": "Aptitude and foundational values for Civil Service, integrity, impartiality and non-partisanship, objectivity, dedication to public service, empathy, tolerance and compassion towards the weaker-sections.",
+      "microthemes": [
+        {
+          "id": "gs4.aptitude.integrity",
+          "name": "Integrity, Impartiality & Objectivity",
+          "syllabus": "Integrity, impartiality, non-partisanship and objectivity in public service.",
+          "keywords": ["integrity", "impartiality", "non-partisanship", "objectivity", "neutrality", "honesty", "fairness", "incorruptib", "rectitude", "courage of conviction"]
+        },
+        {
+          "id": "gs4.aptitude.empathy",
+          "name": "Empathy, Compassion & Dedication to Public Service",
+          "syllabus": "Dedication to public service, empathy, tolerance and compassion towards the weaker sections.",
+          "keywords": ["empathy", "compassion", "tolerance", "dedication to public service", "weaker section", "sensitivity", "humane", "service orientation", "altruism", "care"]
+        },
+        {
+          "id": "gs4.aptitude.foundational",
+          "name": "Aptitude & Foundational Values",
+          "syllabus": "Aptitude for civil service and the cluster of foundational values expected of a public servant.",
+          "keywords": ["aptitude", "foundational value", "civil service value", "qualities required", "competence", "commitment", "perseverance", "discipline"]
+        }
+      ]
+    },
+    {
+      "id": "gs4.ei",
+      "name": "Emotional Intelligence",
+      "syllabus": "Emotional intelligence - concepts, and their utilities and application in administration and governance.",
+      "microthemes": [
+        {
+          "id": "gs4.ei.concepts",
+          "name": "Emotional Intelligence: Concepts & Application",
+          "syllabus": "Concepts of emotional intelligence and their utility and application in administration and governance.",
+          "keywords": ["emotional intelligence", "emotional quotient", "self-awareness", "self awareness", "self-regulation", "empathy in administration", "interpersonal", "emotion", "stress management", "motivation", "social skill"]
+        }
+      ]
+    },
+    {
+      "id": "gs4.thinkers",
+      "name": "Moral Thinkers & Philosophers",
+      "syllabus": "Contributions of moral thinkers and philosophers from India and world.",
+      "microthemes": [
+        {
+          "id": "gs4.thinkers.indian",
+          "name": "Indian Moral Thinkers",
+          "syllabus": "Contributions of Indian moral thinkers, reformers and philosophers.",
+          "keywords": ["gandhi", "vivekananda", "buddha", "kautilya", "thiruvalluvar", "kabir", "tagore", "ambedkar", "sri aurobindo", "guru nanak", "radhakrishnan", "jp narayan", "indian thinker"]
+        },
+        {
+          "id": "gs4.thinkers.world",
+          "name": "Western & World Moral Thinkers",
+          "syllabus": "Contributions of moral thinkers and philosophers from around the world.",
+          "keywords": ["socrates", "plato", "aristotle", "kant", "mill", "bentham", "utilitarian", "rawls", "nietzsche", "confucius", "aquinas", "spinoza", "hegel", "philosopher", "moral thinker", "quotation", "what does this quotation mean", "bring out what it means"]
+        }
+      ]
+    },
+    {
+      "id": "gs4.public-admin",
+      "name": "Public/Civil Service Values & Ethics in Public Administration",
+      "syllabus": "Public/Civil service values and Ethics in Public administration: Status and problems; ethical concerns and dilemmas in government and private institutions; laws, rules, regulations and conscience as sources of ethical guidance; accountability and ethical governance; strengthening of ethical and moral values in governance; ethical issues in international relations and funding; corporate governance.",
+      "microthemes": [
+        {
+          "id": "gs4.pa.dilemmas",
+          "name": "Ethical Concerns & Dilemmas in Government and Private Institutions",
+          "syllabus": "Status and problems of public service ethics; dilemmas faced in government and private institutions.",
+          "keywords": ["ethical dilemma", "dilemma", "ethical concern", "conflict of interest", "moral dilemma", "difficult choice", "ends and means", "whistle blowing", "loyalty"]
+        },
+        {
+          "id": "gs4.pa.sources-guidance",
+          "name": "Laws, Rules, Regulations & Conscience",
+          "syllabus": "Laws, rules, regulations and conscience as sources of ethical guidance.",
+          "keywords": ["laws, rules", "sources of ethical guidance", "conscience as", "rule bound", "letter and spirit", "discretion", "code of conduct as", "legal versus ethical"]
+        },
+        {
+          "id": "gs4.pa.accountability",
+          "name": "Accountability & Ethical Governance",
+          "syllabus": "Accountability, ethical governance and strengthening of ethical and moral values in governance.",
+          "keywords": ["accountability", "ethical governance", "strengthening of ethical", "moral values in governance", "responsib", "answerability", "institutional mechanism for ethics", "citizen centric"]
+        },
+        {
+          "id": "gs4.pa.international-corporate",
+          "name": "Ethics in International Relations, Funding & Corporate Governance",
+          "syllabus": "Ethical issues in international relations and funding; corporate governance.",
+          "keywords": ["international relations and funding", "corporate governance", "corporate social responsibility", "csr", "business ethics", "multinational", "foreign funding", "global ethics", "corporate fraud", "shareholder"]
+        }
+      ]
+    },
+    {
+      "id": "gs4.probity",
+      "name": "Probity in Governance",
+      "syllabus": "Probity in Governance: Concept of public service; Philosophical basis of governance and probity; Information sharing and transparency in government, Right to Information, Codes of Ethics, Codes of Conduct, Citizen's Charters, Work culture, Quality of service delivery, Utilization of public funds, challenges of corruption.",
+      "microthemes": [
+        {
+          "id": "gs4.probity.concept",
+          "name": "Concept of Public Service & Philosophical Basis of Probity",
+          "syllabus": "Concept of public service and the philosophical basis of governance and probity.",
+          "keywords": ["probity", "concept of public service", "philosophical basis", "public service is", "trusteeship", "public office is a public trust", "governance and probity"]
+        },
+        {
+          "id": "gs4.probity.transparency",
+          "name": "Information Sharing, Transparency & RTI",
+          "syllabus": "Information sharing and transparency in government and the Right to Information.",
+          "keywords": ["information sharing", "transparency in government", "right to information", "rti", "openness", "secrecy", "official secrets", "proactive disclosure"]
+        },
+        {
+          "id": "gs4.probity.codes",
+          "name": "Codes of Ethics, Codes of Conduct & Citizen's Charters",
+          "syllabus": "Codes of ethics, codes of conduct and citizen's charters as instruments of probity.",
+          "keywords": ["code of ethics", "code of conduct", "citizen's charter", "citizens charter", "service charter", "conduct rules", "professional code"]
+        },
+        {
+          "id": "gs4.probity.work-culture",
+          "name": "Work Culture & Quality of Service Delivery",
+          "syllabus": "Work culture, quality of service delivery and utilisation of public funds.",
+          "keywords": ["work culture", "quality of service delivery", "utilization of public funds", "utilisation of public funds", "efficiency in", "public money", "wasteful expenditure", "punctuality", "attitude to work"]
+        },
+        {
+          "id": "gs4.probity.corruption",
+          "name": "Challenges of Corruption",
+          "syllabus": "Forms, causes and consequences of corruption and measures to combat it.",
+          "keywords": ["corruption", "corrupt", "bribe", "bribery", "graft", "vigilance", "anti-corruption", "nepotism", "favouritism", "crony", "kickback", "rent seeking", "integrity pact"]
+        }
+      ]
+    },
+    {
+      "id": "gs4.case-studies",
+      "name": "Case Studies",
+      "syllabus": "Case Studies on above issues.",
+      "microthemes": [
+        {
+          "id": "gs4.cs.case-study",
+          "name": "Case Studies",
+          "syllabus": "Applied case studies on ethics, integrity, probity and administrative dilemmas.",
+          "keywords": ["case study", "you are the", "what are the options available", "options available to you", "course of action", "what would you do", "you are posted", "as a district", "district magistrate", "you are working as", "critically analyse the following", "in the above case", "district collector", "sub-divisional"]
+        }
+      ]
+    }
+  ]
+}

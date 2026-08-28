@@ -1,0 +1,242 @@
+{
+  "id": "GS2",
+  "name": "General Studies II",
+  "subtitle": "Governance, Constitution, Polity, Social Justice and International Relations",
+  "marks": 250,
+  "sections": [
+    {
+      "id": "gs2.constitution",
+      "name": "Indian Constitution",
+      "syllabus": "Indian Constitution - historical underpinnings, evolution, features, amendments, significant provisions and basic structure. Comparison of the Indian constitutional scheme with that of other countries.",
+      "microthemes": [
+        {
+          "id": "gs2.constitution.evolution",
+          "name": "Historical Underpinnings & Evolution",
+          "syllabus": "Colonial constitutional development, the Constituent Assembly, and the making of the Constitution.",
+          "keywords": ["constituent assembly", "government of india act", "historical underpinning", "framers of the constitution", "constitution making", "drafting the constitution", "objective resolution", "colonial legacy", "1935"]
+        },
+        {
+          "id": "gs2.constitution.basic-structure",
+          "name": "Features, Preamble & Basic Structure",
+          "syllabus": "Salient features, Preamble, basic structure doctrine and constitutional morality.",
+          "keywords": ["basic structure", "preamble", "constitutional morality", "salient features of the constitution", "spirit of the constitution", "kesavananda", "constitutionalism", "rule of law", "sovereign"]
+        },
+        {
+          "id": "gs2.constitution.amendments",
+          "name": "Amendments & Significant Provisions",
+          "syllabus": "Amendment procedure, landmark amendments and significant constitutional provisions.",
+          "keywords": ["amendment", "constitutional amendment", "article 3", "schedule", "ninth schedule", "constitutional provision", "amending power"]
+        },
+        {
+          "id": "gs2.constitution.rights-duties",
+          "name": "Fundamental Rights, DPSP & Duties",
+          "syllabus": "Fundamental Rights, Directive Principles of State Policy, Fundamental Duties and their interplay.",
+          "keywords": ["fundamental right", "directive principle", "dpsp", "fundamental duties", "right to privacy", "right to life", "article 21", "article 19", "freedom of speech", "right to equality", "article 14", "right to education", "right to property", "judicially enforceable", "writ"]
+        },
+        {
+          "id": "gs2.constitution.comparison",
+          "name": "Comparison with Other Constitutions",
+          "syllabus": "Comparison of the Indian constitutional scheme with that of other countries.",
+          "keywords": ["compare", "comparison", "other countries", "west minster", "westminster", "presidential system", "parliamentary system in", "us constitution", "british constitution", "french", "chinese constitution", "unlike india", "france", "learn from the indian constitution"]
+        }
+      ]
+    },
+    {
+      "id": "gs2.federalism",
+      "name": "Federalism & Devolution",
+      "syllabus": "Functions and responsibilities of the Union and the States, issues and challenges pertaining to the federal structure, devolution of powers and finances up to local levels and challenges therein.",
+      "microthemes": [
+        {
+          "id": "gs2.federalism.centre-state",
+          "name": "Union-State Relations & Federal Challenges",
+          "syllabus": "Legislative, administrative and financial relations between the Union and States; cooperative and competitive federalism.",
+          "keywords": ["federal", "federalism", "centre-state", "union and the states", "state autonomy", "cooperative federalism", "competitive federalism", "governor", "article 356", "president's rule", "concurrent list", "state list", "finance commission", "gst council", "devolution of finances", "niti aayog", "federation", "centralising", "centralizing", "unity and integrity"]
+        },
+        {
+          "id": "gs2.federalism.inter-state",
+          "name": "Inter-State Relations & Dispute Redressal",
+          "syllabus": "Inter-state councils, zonal councils, river water disputes and boundary disputes.",
+          "keywords": ["inter-state", "interstate", "river water dispute", "water dispute", "boundary dispute", "zonal council", "inter-state council", "tribunal for", "article 262"]
+        },
+        {
+          "id": "gs2.federalism.local-government",
+          "name": "Local Government & Grassroots Devolution",
+          "syllabus": "Panchayati Raj Institutions, urban local bodies, 73rd and 74th Amendments, functions, funds and functionaries.",
+          "keywords": ["panchayat", "panchayati raj", "local government", "local bodies", "urban local", "municipal", "73rd amendment", "74th amendment", "gram sabha", "grassroots", "decentralization", "decentralisation", "self-government", "local self", "mayor", "ward", "local institution", "urban amenities in rural areas", "pura", "district", "taluka", "administrative area"]
+        },
+        {
+          "id": "gs2.federalism.special-areas",
+          "name": "Special Provisions & Scheduled Areas",
+          "syllabus": "Articles 370/371, Fifth and Sixth Schedules, PESA, autonomous councils and asymmetric federalism.",
+          "keywords": ["article 370", "article 371", "fifth schedule", "sixth schedule", "pesa", "scheduled areas", "autonomous council", "tribal areas", "special status", "asymmetric", "union territory"]
+        }
+      ]
+    },
+    {
+      "id": "gs2.polity",
+      "name": "Polity: Institutions & Processes",
+      "syllabus": "Separation of powers between various organs, dispute redressal mechanisms and institutions. Parliament and State legislatures - structure, functioning, conduct of business, powers & privileges and issues arising out of these. Structure, organization and functioning of the Executive and the Judiciary. Salient features of the Representation of People's Act. Appointment to various Constitutional posts, powers, functions and responsibilities of various Constitutional Bodies. Statutory, regulatory and various quasi-judicial bodies.",
+      "microthemes": [
+        {
+          "id": "gs2.polity.legislature",
+          "name": "Parliament & State Legislatures",
+          "syllabus": "Structure, functioning, conduct of business, powers, privileges, committees and legislative decline.",
+          "keywords": ["parliament", "legislature", "lok sabha", "rajya sabha", "legislative assembly", "speaker", "parliamentary committee", "conduct of business", "privileges", "money bill", "ordinance", "anti-defection", "question hour", "private member", "parliamentary democracy", "law-making", "legislation process", "bicameral", "deliberative"]
+        },
+        {
+          "id": "gs2.polity.executive",
+          "name": "Executive: Structure & Functioning",
+          "syllabus": "President, Prime Minister, Council of Ministers, Ministries and Departments, cabinet system.",
+          "keywords": ["executive", "president of india", "prime minister", "council of ministers", "cabinet", "ministries and departments", "governor of the state", "chief minister", "bureaucracy structure", "secretariat", "collective responsibility", "death sentence", "commuting", "mercy petition", "pardon"]
+        },
+        {
+          "id": "gs2.polity.judiciary",
+          "name": "Judiciary, Judicial Review & Activism",
+          "syllabus": "Supreme Court and High Courts, judicial review, PIL, judicial activism, appointments and judicial reform.",
+          "keywords": ["judiciary", "judicial", "supreme court", "high court", "judicial review", "judicial activism", "public interest litigation", "collegium", "njac", "judges", "pendency", "access to justice", "judicial overreach", "court", "verdict", "bench"]
+        },
+        {
+          "id": "gs2.polity.separation-powers",
+          "name": "Separation of Powers & Dispute Redressal",
+          "syllabus": "Separation of powers between organs, checks and balances, tribunals and alternative dispute redressal.",
+          "keywords": ["separation of powers", "checks and balances", "tribunal", "quasi-judicial", "dispute redressal", "arbitration", "lok adalat", "alternative dispute", "administrative justice", "encroachment on"]
+        },
+        {
+          "id": "gs2.polity.elections",
+          "name": "Elections, RPA & Electoral Reforms",
+          "syllabus": "Representation of the People Act, election commission, electoral reforms, political parties and funding.",
+          "keywords": ["representation of people", "election", "electoral", "election commission", "model code of conduct", "electoral reform", "political part", "electoral bond", "voter", "franchise", "simultaneous elections", "one nation one election", "criminalisation of politics", "criminalization of politics", "delimitation", "party system"]
+        },
+        {
+          "id": "gs2.polity.bodies",
+          "name": "Constitutional, Statutory & Regulatory Bodies",
+          "syllabus": "Appointment, powers and functions of constitutional posts and statutory, regulatory and quasi-judicial bodies.",
+          "keywords": ["constitutional bod", "statutory body", "regulatory", "quasi-judicial bod", "cag", "comptroller and auditor", "attorney general", "upsc", "public service commission", "national commission", "human rights commission", "finance commission", "lokpal", "central vigilance", "regulator", "ombudsman", "appointment to various", "information commission", "sebi", "trai", "cbi", "regulate", "tariff authority"]
+        },
+        {
+          "id": "gs2.polity.pressure-groups",
+          "name": "Pressure Groups & Informal Associations",
+          "syllabus": "Pressure groups and formal/informal associations and their role in the polity.",
+          "keywords": ["pressure group", "lobby", "informal association", "interest group", "civil society organisation in politics", "trade union", "farmer organisation", "advocacy", "farmers' organisation", "farmers organisation", "influence the policy", "non-state actor"]
+        }
+      ]
+    },
+    {
+      "id": "gs2.governance",
+      "name": "Governance",
+      "syllabus": "Government policies and interventions for development in various sectors and issues arising out of their design and implementation. Development processes and the development industry - the role of NGOs, SHGs, various groups and associations, donors, charities, institutional and other stakeholders. Important aspects of governance, transparency and accountability, e-governance applications, models, successes, limitations, and potential; citizens charters, transparency & accountability and institutional and other measures. Role of civil services in a democracy.",
+      "microthemes": [
+        {
+          "id": "gs2.governance.policy-design",
+          "name": "Policy Design & Implementation",
+          "syllabus": "Government policies and interventions for development and issues arising out of their design and implementation.",
+          "keywords": ["government policies", "policy intervention", "implementation of", "scheme", "mission", "programme", "design and implementation", "flagship", "policy making", "outcome", "last mile", "aspirational district", "convergence", "development discourse", "service sector", "liberalization", "privatization", "globalization", "sports", "olympics", "news media"]
+        },
+        {
+          "id": "gs2.governance.transparency",
+          "name": "Transparency, Accountability & RTI",
+          "syllabus": "Transparency and accountability mechanisms, Right to Information, audit and social audit.",
+          "keywords": ["transparency", "accountability", "right to information", "rti", "social audit", "whistle blower", "whistleblower", "disclosure", "public scrutiny", "answerab", "people's participation", "participation in the governance"]
+        },
+        {
+          "id": "gs2.governance.egov",
+          "name": "E-Governance & Service Delivery",
+          "syllabus": "E-governance applications, models, successes and limitations; citizens charters; models of service delivery.",
+          "keywords": ["e-governance", "egovernance", "digital governance", "citizens charter", "citizen charter", "service delivery", "digital india", "aadhaar", "direct benefit transfer", "dbt", "online platform", "governance model", "grievance redressal", "single window", "digital literacy", "digital illiteracy", "information and communication technology", "digital divide"]
+        },
+        {
+          "id": "gs2.governance.civil-services",
+          "name": "Civil Services in a Democracy",
+          "syllabus": "Role of civil services in a democracy, bureaucratic reform, neutrality and capacity building.",
+          "keywords": ["civil service", "civil servant", "bureaucra", "administrative reform", "lateral entry", "mission karmayogi", "generalist", "steel frame", "political neutrality", "public administration in india"]
+        },
+        {
+          "id": "gs2.governance.development-industry",
+          "name": "NGOs, SHGs & Development Stakeholders",
+          "syllabus": "Development processes and the development industry - NGOs, SHGs, groups, associations, donors, charities and other stakeholders.",
+          "keywords": ["ngo", "non-governmental", "self help group", "self-help group", "shg", "civil society", "voluntary organisation", "donor", "charit", "fcra", "philanthropy", "community based organisation", "cooperative societ", "development industry", "stakeholder"]
+        }
+      ]
+    },
+    {
+      "id": "gs2.social-justice",
+      "name": "Social Justice",
+      "syllabus": "Welfare schemes for vulnerable sections of the population by the Centre and States and the performance of these schemes; mechanisms, laws, institutions and bodies constituted for the protection and betterment of these vulnerable sections. Issues relating to development and management of Social Sector/Services relating to Health, Education, Human Resources. Issues relating to poverty and hunger.",
+      "microthemes": [
+        {
+          "id": "gs2.sj.welfare-vulnerable",
+          "name": "Welfare Schemes & Protection of Vulnerable Sections",
+          "syllabus": "Welfare schemes for vulnerable sections and the mechanisms, laws, institutions and bodies for their protection.",
+          "keywords": ["welfare scheme", "vulnerable section", "protection of", "child rights", "child labour", "juvenile", "senior citizen", "persons with disabilit", "trafficking", "manual scavenging", "denotified", "safai", "beggary", "atrocities act", "minority welfare", "tribal welfare", "forest rights act", "child policy"]
+        },
+        {
+          "id": "gs2.sj.health",
+          "name": "Health Sector",
+          "syllabus": "Development and management of health services, public health, health financing and access.",
+          "keywords": ["health", "healthcare", "public health", "hospital", "medical", "disease burden", "ayushman", "national health", "nutrition", "immunisation", "immunization", "pandemic response", "mental health", "doctor", "primary health"]
+        },
+        {
+          "id": "gs2.sj.education",
+          "name": "Education Sector",
+          "syllabus": "Development and management of educational services, school and higher education, quality and access.",
+          "keywords": ["education", "school", "literacy", "higher education", "university education", "national education policy", "nep", "learning outcome", "teacher", "student", "curriculum", "mid-day meal", "dropout", "vocational education", "anganwadi"]
+        },
+        {
+          "id": "gs2.sj.human-resources",
+          "name": "Human Resources & Skilling",
+          "syllabus": "Human resource development, skilling and social sector service management.",
+          "keywords": ["human resource", "skill development", "skilling", "demographic dividend", "vocational training", "apprenticeship", "employability", "manpower", "human development"]
+        },
+        {
+          "id": "gs2.sj.poverty-hunger",
+          "name": "Poverty & Hunger",
+          "syllabus": "Issues relating to poverty and hunger and their measurement and mitigation.",
+          "keywords": ["poverty", "hunger", "multidimensional poverty", "food insecurity", "starvation", "undernourish", "poverty line", "eradication of poverty", "destitute", "safety net"]
+        }
+      ]
+    },
+    {
+      "id": "gs2.ir",
+      "name": "International Relations",
+      "syllabus": "India and its neighborhood - relations. Bilateral, regional and global groupings and agreements involving India and/or affecting India's interests. Effect of policies and politics of developed and developing countries on India's interests, Indian diaspora. Important International institutions, agencies and fora - their structure, mandate.",
+      "microthemes": [
+        {
+          "id": "gs2.ir.neighbourhood",
+          "name": "India & Its Neighbourhood",
+          "syllabus": "Relations with Pakistan, China, Nepal, Bangladesh, Sri Lanka, Myanmar, Bhutan, Afghanistan and Maldives.",
+          "keywords": ["neighbour", "neighbor", "pakistan", "china", "nepal", "bangladesh", "sri lanka", "myanmar", "bhutan", "afghanistan", "maldives", "border with", "indus water treaty", "line of actual control", "neighbourhood first", "south asia", "string of pearls", "gujral doctrine"]
+        },
+        {
+          "id": "gs2.ir.bilateral-powers",
+          "name": "Bilateral Relations with Major Powers & Regions",
+          "syllabus": "India's bilateral relations with the USA, Russia, EU, Japan, West Asia, Africa and Latin America.",
+          "keywords": ["united states", "usa", "russia", "european union", "japan", "west asia", "middle east", "gulf", "israel", "iran", "africa", "latin america", "australia", "asean countries", "central asia", "bilateral", "strategic partnership", "defence agreement"]
+        },
+        {
+          "id": "gs2.ir.groupings",
+          "name": "Regional & Global Groupings and Agreements",
+          "syllabus": "SAARC, BIMSTEC, ASEAN, QUAD, BRICS, SCO, G20, IORA and trade agreements involving India.",
+          "keywords": ["saarc", "bimstec", "asean", "quad", "brics", "shanghai cooperation", "sco", "g20", "g-20", "iora", "regional grouping", "free trade agreement", "rcep", "trade agreement", "bloc", "multilateral", "plurilateral", "connectivity project", "belt and road"]
+        },
+        {
+          "id": "gs2.ir.institutions",
+          "name": "International Institutions & Fora",
+          "syllabus": "Structure and mandate of the UN and its agencies, WTO, IMF, World Bank, WHO, ICJ, IAEA and other bodies.",
+          "keywords": ["united nations", "security council", "unsc", "world trade organization", "wto", "international monetary fund", "imf", "world bank", "who", "international court", "icj", "iaea", "unesco", "unhrc", "international institution", "global governance", "reform of the un", "treaty", "convention", "protocol", "international law", "export control regime", "new development bank", "asian infrastructure investment bank", "aiib", "funding agenc"]
+        },
+        {
+          "id": "gs2.ir.policies-effects",
+          "name": "Policies of Other Countries Affecting India",
+          "syllabus": "Effect of the policies and politics of developed and developing countries on India's interests.",
+          "keywords": ["affecting india's interest", "india's interest", "protectionism", "sanction", "immigration policy", "visa", "trade war", "supply chain resilience", "geopolitic", "indo-pacific", "energy security diplomacy", "foreign policy of", "image of india", "oppressed and marginalised", "look east", "act east"]
+        },
+        {
+          "id": "gs2.ir.diaspora",
+          "name": "Indian Diaspora",
+          "syllabus": "Role, contribution and concerns of the Indian diaspora.",
+          "keywords": ["diaspora", "overseas indian", "nri", "pio", "remittance", "expatriate", "indian community abroad", "indentured"]
+        }
+      ]
+    }
+  ]
+}

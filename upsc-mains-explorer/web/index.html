@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UPSC Mains Microtheme Explorer</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <span class="mark">UM</span>
+    <div>
+      <h1>UPSC Mains Explorer</h1>
+      <p class="sub">Previous-year questions, mapped to syllabus microthemes</p>
+    </div>
+  </div>
+  <div class="search-wrap">
+    <input id="search" type="search" placeholder="Search questions, themes, keywords&hellip;  (press /)" autocomplete="off" spellcheck="false">
+    <button id="clear-search" class="ghost" title="Clear">&times;</button>
+  </div>
+  <nav class="views" id="views">
+    <button data-view="browse" class="active">Browse</button>
+    <button data-view="themes">Themes</button>
+    <button data-view="coverage">Coverage</button>
+    <button data-view="practice">Practice</button>
+  </nav>
+  <button id="theme-toggle" class="ghost" title="Toggle theme">&#9789;</button>
+</header>
+
+<div class="shell">
+  <aside class="sidebar" id="sidebar">
+    <section class="filter-block">
+      <h2>Paper</h2>
+      <div class="chips" id="paper-chips"></div>
+    </section>
+    <section class="filter-block">
+      <h2>Year</h2>
+      <div class="chips years" id="year-chips"></div>
+    </section>
+    <section class="filter-block">
+      <h2>Marks</h2>
+      <div class="chips" id="marks-chips"></div>
+    </section>
+    <section class="filter-block">
+      <h2>Show</h2>
+      <label class="toggle"><input type="checkbox" id="only-bookmarked"> Bookmarked only</label>
+      <label class="toggle"><input type="checkbox" id="only-unclassified"> Unclassified only</label>
+      <label class="toggle"><input type="checkbox" id="hide-attempted"> Hide attempted</label>
+    </section>
+    <section class="filter-block grow">
+      <h2>Microthemes <button id="clear-themes" class="linkish">reset</button></h2>
+      <div id="theme-tree" class="tree"></div>
+    </section>
+  </aside>
+
+  <main id="main">
+    <div class="toolbar">
+      <div class="result-count" id="result-count"></div>
+      <div class="toolbar-right">
+        <label class="select">Group
+          <select id="group-by">
+            <option value="none">flat</option>
+            <option value="microtheme" selected>by microtheme</option>
+            <option value="year">by year</option>
+            <option value="paper">by paper</option>
+          </select>
+        </label>
+        <button id="export" class="ghost">Export .md</button>
+      </div>
+    </div>
+    <div id="view-browse" class="view"></div>
+    <div id="view-themes" class="view hidden"></div>
+    <div id="view-coverage" class="view hidden"></div>
+    <div id="view-practice" class="view hidden"></div>
+  </main>
+</div>
+
+<footer class="foot">
+  <span id="foot-meta"></span>
+  <button id="about-btn" class="linkish">About this data</button>
+</footer>
+
+<dialog id="about">
+  <h2>About this question bank</h2>
+  <div id="about-body"></div>
+  <form method="dialog"><button class="primary">Close</button></form>
+</dialog>
+
+<script id="app-data" type="application/json">null</script>
+<script src="app.js"></script>
+</body>
+</html>

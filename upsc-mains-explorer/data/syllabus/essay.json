@@ -1,0 +1,70 @@
+{
+  "id": "ESSAY",
+  "name": "Essay",
+  "subtitle": "Candidates may be required to write essays on multiple topics",
+  "marks": 250,
+  "sections": [
+    {
+      "id": "essay.themes",
+      "name": "Essay Themes",
+      "syllabus": "Candidates will be required to write essays on multiple topics. They will be expected to keep closely to the subject of the essay, to arrange their ideas in orderly fashion, and to write concisely. Credit will be given for effective and exact expression.",
+      "microthemes": [
+        {
+          "id": "essay.philosophical",
+          "name": "Philosophical & Abstract",
+          "syllabus": "Abstract, aphoristic and philosophical prompts requiring conceptual interpretation.",
+          "keywords": ["wisdom", "truth", "happiness", "simplicity", "reality", "rational", "dream", "wander", "thinking is", "self-discovery", "consciousness", "mind", "soul", "philosophy of", "utopian", "chimera", "intuition", "perception", "river", "ambiguit", "joy", "gratitude", "destiny", "courage", "patience", "magical in the mundane", "silence", "solitude"]
+        },
+        {
+          "id": "essay.society",
+          "name": "Society, Culture & Social Justice",
+          "syllabus": "Prompts on social structure, culture, inequality, justice and community.",
+          "keywords": ["society", "social", "culture", "civilization", "civilisation", "caste", "justice", "charity", "inequality", "community", "tradition", "family", "youth", "urban", "rural", "identity", "plural"]
+        },
+        {
+          "id": "essay.women-gender",
+          "name": "Women & Gender",
+          "syllabus": "Prompts on gender relations, women's empowerment and patriarchy.",
+          "keywords": ["women", "woman", "girl", "gender", "patriarchy", "feminis", "new woman", "boys with demands"]
+        },
+        {
+          "id": "essay.education",
+          "name": "Education & Knowledge",
+          "syllabus": "Prompts on education, learning, research and knowledge systems.",
+          "keywords": ["education", "classroom", "school", "learning", "knowledge", "research", "teacher", "literacy", "curriculum", "examination", "mathematics", "reason"]
+        },
+        {
+          "id": "essay.economy",
+          "name": "Economy & Development",
+          "syllabus": "Prompts on growth, development, poverty, employment and economic policy.",
+          "keywords": ["economic", "economy", "development", "growth", "poverty", "employment", "jobless", "capitalism", "market", "farming", "agriculture", "industry", "wealth", "prosperity", "digital economy", "infrastructure", "labour"]
+        },
+        {
+          "id": "essay.polity",
+          "name": "Polity, Governance & Democracy",
+          "syllabus": "Prompts on democracy, governance, federalism, law and public institutions.",
+          "keywords": ["democracy", "governance", "government", "federalism", "state", "law", "policy", "institution", "leader", "administration", "citizen", "corruption", "power", "legislator", "public service"]
+        },
+        {
+          "id": "essay.science-tech",
+          "name": "Science, Technology & Innovation",
+          "syllabus": "Prompts on science, technology, artificial intelligence and innovation.",
+          "keywords": ["technology", "technological", "science", "scientific", "artificial intelligence", "innovation", "digital", "machine", "internet", "social media", "automation", "cyber"]
+        },
+        {
+          "id": "essay.environment",
+          "name": "Environment & Sustainability",
+          "syllabus": "Prompts on ecology, climate change, natural resources and sustainability.",
+          "keywords": ["environment", "climate", "forest", "nature", "natural laws", "ecolog", "sustainab", "water", "earth", "resource", "green", "pollution", "biodiversity"]
+        },
+        {
+          "id": "essay.international",
+          "name": "International Affairs & Security",
+          "syllabus": "Prompts on global order, international relations, security and borders.",
+          "keywords": ["international", "global", "world order", "border", "security", "war", "peace", "diplomacy", "nation", "terrorism", "geopolitic", "nam", "non-alignment", "sovereignty"]
+        }
+      ]
+    }
+  ],
+  "fallback_microtheme": "essay.philosophical"
+}

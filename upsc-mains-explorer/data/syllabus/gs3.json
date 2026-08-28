@@ -1,0 +1,260 @@
+{
+  "id": "GS3",
+  "name": "General Studies III",
+  "subtitle": "Technology, Economic Development, Bio-diversity, Environment, Security and Disaster Management",
+  "marks": 250,
+  "sections": [
+    {
+      "id": "gs3.economy",
+      "name": "Indian Economy & Development",
+      "syllabus": "Indian Economy and issues relating to planning, mobilization of resources, growth, development and employment. Inclusive growth and issues arising from it. Government Budgeting. Effects of liberalization on the economy, changes in industrial policy and their effects on industrial growth. Infrastructure: Energy, Ports, Roads, Airports, Railways etc. Investment models. Land reforms in India.",
+      "microthemes": [
+        {
+          "id": "gs3.economy.growth-planning",
+          "name": "Growth, Planning & Resource Mobilisation",
+          "syllabus": "Planning, mobilization of resources, growth and development, and macroeconomic management.",
+          "keywords": ["economic growth", "planning", "five year plan", "niti aayog", "mobilization of resources", "mobilisation of resources", "gdp", "national income", "savings rate", "capital formation", "economic development", "economic reform", "growth rate", "development model", "economic survey", "structural transformation", "services sector"]
+        },
+        {
+          "id": "gs3.economy.inclusive-employment",
+          "name": "Inclusive Growth & Employment",
+          "syllabus": "Inclusive growth, jobless growth, informal sector, wages and labour reform.",
+          "keywords": ["inclusive growth", "employment", "unemployment", "jobless growth", "job creation", "informal sector", "unorganised sector", "labour reform", "labour code", "gig economy", "wage", "mgnrega", "livelihood generation", "workforce", "labour force participation", "migrant worker", "demographic dividend", "employability"]
+        },
+        {
+          "id": "gs3.economy.budget-fiscal",
+          "name": "Government Budgeting & Fiscal Policy",
+          "syllabus": "Budgetary process, fiscal deficit, taxation, GST, fiscal federalism and public expenditure.",
+          "keywords": ["budget", "budgeting", "fiscal deficit", "fiscal policy", "taxation", "tax", "gst", "subsid", "public expenditure", "fiscal consolidation", "revenue deficit", "frbm", "off-budget", "borrowing", "disinvestment"]
+        },
+        {
+          "id": "gs3.economy.money-banking",
+          "name": "Money, Banking & Financial Sector",
+          "syllabus": "Monetary policy, banking sector health, NPAs, financial inclusion and capital markets.",
+          "keywords": ["banking", "bank", "monetary policy", "reserve bank", "rbi", "npa", "non-performing", "financial inclusion", "credit", "insolvency", "bankruptcy", "capital market", "microfinance", "digital payment", "cryptocurrenc", "inflation", "interest rate", "financial sector", "insurance"]
+        },
+        {
+          "id": "gs3.economy.external-sector",
+          "name": "External Sector, Trade & Investment",
+          "syllabus": "Foreign trade, FDI, balance of payments, exchange rate, WTO issues and export competitiveness.",
+          "keywords": ["foreign direct investment", "fdi", "foreign trade", "export", "import", "balance of payments", "current account", "exchange rate", "rupee", "trade deficit", "wto", "tariff", "global value chain", "foreign investment", "capital flow", "protectionism", "currency", "world trade", "macroeconomic"]
+        },
+        {
+          "id": "gs3.economy.industry",
+          "name": "Liberalisation, Industrial Policy & Industrial Growth",
+          "syllabus": "Effects of liberalization, changes in industrial policy, MSMEs, manufacturing and Make in India.",
+          "keywords": ["liberalization", "liberalisation", "industrial policy", "industrial growth", "industrialisation", "manufacturing sector", "make in india", "msme", "small scale industr", "textile industry", "automobile", "production linked incentive", "pli", "start-up", "startup", "entrepreneur", "ease of doing business", "public sector undertaking", "privatisation", "privatization"]
+        },
+        {
+          "id": "gs3.economy.infrastructure",
+          "name": "Infrastructure: Energy, Transport & Logistics",
+          "syllabus": "Energy, ports, roads, airports, railways, logistics and urban infrastructure.",
+          "keywords": ["infrastructure", "energy sector", "power sector", "electricity", "discom", "ports", "road", "highway", "airport", "railway", "logistics", "waterway", "metro rail", "pipeline", "telecom infrastructure", "gati shakti", "connectivity infrastructure", "transmission", "smart cit", "urban development", "urban transport", "hydroelectric", "run-of-river", "dam"]
+        },
+        {
+          "id": "gs3.economy.investment-models",
+          "name": "Investment Models & PPP",
+          "syllabus": "Public-private partnership, asset monetisation, infrastructure financing and investment models.",
+          "keywords": ["investment model", "public private partnership", "public-private", "ppp", "build operate transfer", "hybrid annuity", "viability gap", "asset monetisation", "asset monetization", "infrastructure financing", "sovereign fund", "national infrastructure pipeline"]
+        },
+        {
+          "id": "gs3.economy.land-reforms",
+          "name": "Land Reforms & Land Governance",
+          "syllabus": "Land reforms in India, tenancy, land acquisition, land records and land use policy.",
+          "keywords": ["land reform", "land ceiling", "tenancy", "land acquisition", "land records", "land holding", "zamindari abolition", "bhoodan", "land bank", "land pooling", "land use policy", "consolidation of holdings"]
+        }
+      ]
+    },
+    {
+      "id": "gs3.agriculture",
+      "name": "Agriculture & Food Management",
+      "syllabus": "Major crops - cropping patterns in various parts of the country, - different types of irrigation and irrigation systems storage, transport and marketing of agricultural produce and issues and related constraints; e-technology in the aid of farmers. Issues related to direct and indirect farm subsidies and minimum support prices; Public Distribution System - objectives, functioning, limitations, revamping; issues of buffer stocks and food security; Technology missions; economics of animal-rearing. Food processing and related industries in India- scope and significance, location, upstream and downstream requirements, supply chain management.",
+      "microthemes": [
+        {
+          "id": "gs3.agri.cropping-irrigation",
+          "name": "Cropping Patterns & Irrigation",
+          "syllabus": "Major crops, cropping patterns, types of irrigation and irrigation systems, water use efficiency.",
+          "keywords": ["cropping pattern", "major crops", "irrigation", "micro irrigation", "canal", "rainfed", "watershed", "crop diversification", "kharif", "rabi", "pulses", "oilseed", "millet", "paddy", "wheat cultivation", "soil health", "fertiliser", "fertilizer", "seed", "water use efficiency", "per drop more crop", "horticulture", "rice-wheat", "rice", "wheat", "allelopathy", "river linking", "interlinking"]
+        },
+        {
+          "id": "gs3.agri.marketing",
+          "name": "Storage, Transport, Marketing & e-Technology",
+          "syllabus": "Storage, transport and marketing of agricultural produce, APMC reform, e-NAM and e-technology for farmers.",
+          "keywords": ["marketing of agricultural", "agricultural marketing", "apmc", "mandi", "e-nam", "storage", "warehouse", "cold chain", "supply chain of agri", "e-technology", "digital agriculture", "contract farming", "farmer producer organisation", "fpo", "post-harvest"]
+        },
+        {
+          "id": "gs3.agri.msp-pds",
+          "name": "Subsidies, MSP, PDS & Food Security",
+          "syllabus": "Farm subsidies, minimum support prices, the Public Distribution System, buffer stocks and food security.",
+          "keywords": ["minimum support price", "msp", "farm subsid", "public distribution system", "pds", "buffer stock", "food security", "national food security act", "ration", "procurement", "fair price shop", "food corporation", "one nation one ration", "food grain", "distribution system"]
+        },
+        {
+          "id": "gs3.agri.allied",
+          "name": "Animal Husbandry, Fisheries & Allied Sectors",
+          "syllabus": "Economics of animal rearing, dairy, fisheries, and allied rural enterprises.",
+          "keywords": ["animal husbandry", "animal rearing", "dairy", "milk", "livestock", "poultry", "fisher", "pisciculture", "blue revolution", "aquaculture", "apiculture", "sericulture", "white revolution", "pink revolution"]
+        },
+        {
+          "id": "gs3.agri.food-processing",
+          "name": "Food Processing Industries",
+          "syllabus": "Scope, significance, location, upstream and downstream requirements and supply chain management.",
+          "keywords": ["food processing", "agro-processing", "value addition", "upstream and downstream", "supply chain management", "food park", "processed food", "agro industr"]
+        },
+        {
+          "id": "gs3.agri.farm-distress",
+          "name": "Farm Incomes, Technology Missions & Agrarian Distress",
+          "syllabus": "Doubling farmer income, technology missions, credit and insurance, and agrarian distress.",
+          "keywords": ["farmer income", "doubling farmers", "agrarian distress", "farmer suicide", "farm loan", "agricultural credit", "crop insurance", "technology mission", "extension services", "natural farming", "organic farming", "green revolution", "farm law", "agricultural reform", "farmer protest", "changes in agriculture", "integrated farming", "organic"]
+        }
+      ]
+    },
+    {
+      "id": "gs3.scitech",
+      "name": "Science & Technology",
+      "syllabus": "Science and Technology - developments and their applications and effects in everyday life. Achievements of Indians in science & technology; indigenization of technology and developing new technology. Awareness in the fields of IT, Space, Computers, robotics, nano-technology, bio-technology and issues relating to intellectual property rights.",
+      "microthemes": [
+        {
+          "id": "gs3.st.space",
+          "name": "Space Technology",
+          "syllabus": "Space programme, satellites, launch vehicles, navigation, space commercialisation and space governance.",
+          "keywords": ["space", "isro", "satellite", "launch vehicle", "navigation system", "irnss", "navic", "gaganyaan", "chandrayaan", "mangalyaan", "space mission", "remote sensing", "orbit", "space debris", "space sector reform"]
+        },
+        {
+          "id": "gs3.st.it-ai",
+          "name": "IT, Computers, AI & Digital Technologies",
+          "syllabus": "Information technology, artificial intelligence, big data, quantum computing, blockchain and their applications.",
+          "keywords": ["information technology", "artificial intelligence", "machine learning", "big data", "quantum", "blockchain", "computing", "algorithm", "internet of things", "5g", "semiconductor", "chip", "data centre", "digital technology", "automation", "software", "supercomput", "drone", "digital india", "digital signature", "authentication", "cloud", "server", "umpire decision"]
+        },
+        {
+          "id": "gs3.st.biotech",
+          "name": "Biotechnology & Health Technology",
+          "syllabus": "Biotechnology, genetic engineering, GM crops, vaccines, biomedical research and bioethics.",
+          "keywords": ["biotechnology", "genetic", "gene", "genome", "gm crop", "genetically modified", "vaccine", "stem cell", "crispr", "bio-medical", "biomedical", "clinical trial", "pharmaceutical", "drug", "antimicrobial resistance", "bioethic", "biotech", "covid", "pandemic", "epidemic"]
+        },
+        {
+          "id": "gs3.st.nano-materials",
+          "name": "Nanotechnology, Robotics & New Materials",
+          "syllabus": "Nano-technology, robotics, advanced materials and emerging engineering technologies.",
+          "keywords": ["nanotechnology", "nano-technology", "nanoparticle", "robotics", "robot", "3d printing", "additive manufacturing", "new materials", "graphene", "sensor technology", "led", "light emitting", "bose-einstein"]
+        },
+        {
+          "id": "gs3.st.nuclear-defence",
+          "name": "Nuclear, Defence & Strategic Technology",
+          "syllabus": "Nuclear energy and technology, defence research, missile systems and strategic indigenisation.",
+          "keywords": ["nuclear", "atomic energy", "thorium", "missile", "defence technology", "drdo", "defence production", "strategic technology", "hypersonic", "submarine", "fighter aircraft", "arms import", "defence indigenisation", "s-400", "air defence"]
+        },
+        {
+          "id": "gs3.st.ipr-innovation",
+          "name": "IPR, R&D and the Innovation Ecosystem",
+          "syllabus": "Intellectual property rights, research and development spending, innovation ecosystem and technology transfer.",
+          "keywords": ["intellectual property", "ipr", "patent", "copyright", "trademark", "traditional knowledge", "research and development", "r&d", "innovation ecosystem", "technology transfer", "indigenization", "indigenisation", "achievements of indians", "scientific temper", "science policy", "nobel prize", "invention", "visvesvaraya", "swaminathan", "scientific research", "career in science"]
+        }
+      ]
+    },
+    {
+      "id": "gs3.environment",
+      "name": "Environment, Biodiversity & Climate Change",
+      "syllabus": "Conservation, environmental pollution and degradation, environmental impact assessment.",
+      "microthemes": [
+        {
+          "id": "gs3.env.conservation",
+          "name": "Biodiversity & Conservation",
+          "syllabus": "Protected areas, wildlife conservation, forests, species protection and community conservation.",
+          "keywords": ["biodiversity", "conservation", "wildlife", "protected area", "national park", "sanctuary", "tiger", "elephant", "species", "habitat", "forest", "afforestation", "ecosystem service", "wetland conservation", "eco-sensitive", "man-animal conflict", "human-wildlife", "invasive species", "endangered", "sand mining", "mining"]
+        },
+        {
+          "id": "gs3.env.pollution",
+          "name": "Pollution, Waste & Degradation",
+          "syllabus": "Air, water, soil and noise pollution, solid and hazardous waste, plastic and e-waste management.",
+          "keywords": ["pollution", "pollutant", "air quality", "particulate", "smog", "stubble burning", "water pollution", "effluent", "solid waste", "plastic waste", "e-waste", "hazardous waste", "sewage", "contamination", "degradation of land", "soil erosion", "desertification", "noise pollution", "clean air", "ncap"]
+        },
+        {
+          "id": "gs3.env.climate",
+          "name": "Climate Change & Global Environmental Governance",
+          "syllabus": "Climate science, mitigation and adaptation, UNFCCC negotiations, carbon markets and climate finance.",
+          "keywords": ["climate change", "global warming", "greenhouse gas", "carbon emission", "net zero", "unfccc", "paris agreement", "cop", "climate finance", "carbon market", "carbon credit", "adaptation", "mitigation", "nationally determined contribution", "climate justice", "emission intensity"]
+        },
+        {
+          "id": "gs3.env.energy-transition",
+          "name": "Sustainable Development & Energy Transition",
+          "syllabus": "Renewable energy, energy efficiency, circular economy, green hydrogen and sustainable development goals.",
+          "keywords": ["renewable energy", "solar", "wind energy", "green hydrogen", "biofuel", "ethanol", "energy transition", "energy efficiency", "circular economy", "sustainable development", "sustainable development goal", "electric vehicle", "clean energy", "energy security", "biomass", "green energy", "energy corridor", "conventional energy"]
+        },
+        {
+          "id": "gs3.env.governance",
+          "name": "Environmental Law, EIA & Institutions",
+          "syllabus": "Environmental impact assessment, environmental laws, National Green Tribunal and regulatory institutions.",
+          "keywords": ["environmental impact assessment", "eia", "environment protection act", "national green tribunal", "ngt", "forest conservation act", "clearance", "environmental governance", "pollution control board", "environmental law", "coastal regulation zone", "compensatory afforestation", "polluter pays", "precautionary principle"]
+        }
+      ]
+    },
+    {
+      "id": "gs3.disaster",
+      "name": "Disaster Management",
+      "syllabus": "Disaster and disaster management.",
+      "microthemes": [
+        {
+          "id": "gs3.dm.hazards-vulnerability",
+          "name": "Hazards, Vulnerability & Risk",
+          "syllabus": "Natural and man-made hazards, vulnerability profiles, risk assessment and early warning.",
+          "keywords": ["disaster", "hazard", "vulnerability", "risk assessment", "early warning", "flood management", "drought management", "cyclone preparedness", "earthquake preparedness", "landslide", "heat wave", "urban flooding", "glacial lake", "industrial accident", "chemical disaster", "forest fire"]
+        },
+        {
+          "id": "gs3.dm.institutional",
+          "name": "Disaster Management Framework & Response",
+          "syllabus": "Disaster Management Act, NDMA, NDRF, relief and rehabilitation, resilience and Sendai Framework.",
+          "keywords": ["disaster management", "ndma", "ndrf", "sendai", "relief and rehabilitation", "mitigation plan", "resilience", "preparedness", "response mechanism", "recovery", "community based disaster", "disaster risk reduction"]
+        }
+      ]
+    },
+    {
+      "id": "gs3.security",
+      "name": "Internal Security",
+      "syllabus": "Linkages between development and spread of extremism. Role of external state and non-state actors in creating challenges to internal security. Challenges to internal security through communication networks, role of media and social networking sites in internal security challenges, basics of cyber security; money-laundering and its prevention. Security challenges and their management in border areas - linkages of organized crime with terrorism. Various Security forces and agencies and their mandate.",
+      "microthemes": [
+        {
+          "id": "gs3.sec.extremism",
+          "name": "Development & the Spread of Extremism",
+          "syllabus": "Left wing extremism, insurgency in the North-East and Jammu & Kashmir, and development-security linkages.",
+          "keywords": ["extremism", "left wing extremism", "naxal", "maoist", "insurgen", "north east", "north-east", "jammu and kashmir", "militanc", "radicalisation", "radicalization", "development and spread", "tribal alienation", "afspa", "mob violence", "law and order", "lynching", "radicalism"]
+        },
+        {
+          "id": "gs3.sec.external-actors",
+          "name": "External State & Non-State Actors, Terrorism",
+          "syllabus": "Cross-border terrorism, proxy war, non-state actors and counter-terrorism.",
+          "keywords": ["terroris", "non-state actor", "external state", "cross-border", "proxy war", "insurgent group", "counter-terror", "sleeper cell", "infiltration", "state sponsored", "isis", "indoctrination", "economic corridor", "cpec"]
+        },
+        {
+          "id": "gs3.sec.cyber",
+          "name": "Cyber Security & Communication Networks",
+          "syllabus": "Basics of cyber security, critical information infrastructure, data protection and cyber warfare.",
+          "keywords": ["cyber security", "cybersecurity", "cyber attack", "cyber crime", "cyber warfare", "critical infrastructure", "data protection", "data privacy", "hacking", "ransomware", "communication network", "encryption", "surveillance", "information warfare", "cyberdome", "cyber"]
+        },
+        {
+          "id": "gs3.sec.media",
+          "name": "Media, Social Networking & Internal Security",
+          "syllabus": "Role of media and social networking sites in internal security challenges, misinformation and propaganda.",
+          "keywords": ["social media", "social networking", "media in internal security", "fake news", "misinformation", "disinformation", "propaganda", "hate speech", "deepfake", "internet shutdown"]
+        },
+        {
+          "id": "gs3.sec.money-laundering",
+          "name": "Money Laundering & Organised Crime",
+          "syllabus": "Money laundering and its prevention, terror financing, narcotics and linkages of organised crime with terrorism.",
+          "keywords": ["money laundering", "money-laundering", "black money", "terror financing", "hawala", "organised crime", "organized crime", "narcotic", "drug trafficking", "smuggling", "fatf", "enforcement directorate", "counterfeit currency", "human trafficking"]
+        },
+        {
+          "id": "gs3.sec.borders",
+          "name": "Border Management",
+          "syllabus": "Security challenges and their management in border areas, coastal security and border infrastructure.",
+          "keywords": ["border area", "border management", "border security", "coastal security", "maritime security", "porous border", "border infrastructure", "fencing", "island territor", "exclusive economic zone", "transborder", "illegal migration"]
+        },
+        {
+          "id": "gs3.sec.forces",
+          "name": "Security Forces & Agencies",
+          "syllabus": "Mandate, structure and reform of security forces, paramilitary and intelligence agencies.",
+          "keywords": ["security force", "paramilitary", "central armed police", "intelligence agenc", "police reform", "armed forces", "nia", "cds", "theatre command", "military reform", "capacity building of forces"]
+        }
+      ]
+    }
+  ]
+}
